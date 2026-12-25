@@ -1,0 +1,37 @@
+match_date,team,competition,home_team,away_team,home_goals,away_goals,extra_time,appeared,minutes,source
+2026-07-16,Lech,Super Cup,Lech,Gornik Zabrze,3,1,false,true,90,Sofascore
+2026-07-21,Lech,UEFA Champions League,AGF,Lech,1,4,false,true,90,Sofascore
+2026-07-25,Lech,Ekstraklasa,Lech,Cracovia,0,0,false,true,90,Sofascore
+2026-07-29,Lech,UEFA Champions League,Lech,AGF,1,4,true,true,120,Sofascore
+2026-08-01,Lech,Ekstraklasa,Wieczysta Krakow,Lech,1,2,false,true,45,Sofascore
+2026-08-06,Lech,UEFA Europa League,Lech,KI Klaksvik,1,0,false,true,90,Derived from mecze24 season total
+2026-08-09,Lech,Ekstraklasa,Lech,Piast Gliwice,3,0,false,true,90,Sofascore
+2026-08-14,Lech,UEFA Europa League,KI Klaksvik,Lech,0,5,false,true,90,Derived from mecze24 season total; dziennik.pl
+2026-08-20,Lech,UEFA Europa League,Lech,Thun,7,0,false,true,90,Derived from mecze24 season total
+2026-08-27,Lech,UEFA Europa League,Thun,Lech,2,2,false,true,90,Derived from mecze24 season total
+2026-08-30,Lech,Ekstraklasa,Widzew Lodz,Lech,2,3,false,true,90,Sofascore
+2026-09-03,Lech,Ekstraklasa,Lech,Jagiellonia Bialystok,2,1,false,true,90,Sofascore
+2026-09-06,Lech,Ekstraklasa,Lech,Rakow Czestochowa,1,0,false,true,90,Sofascore
+2026-09-12,Lech,Ekstraklasa,Gornik Zabrze,Lech,2,1,false,true,90,Sofascore
+2026-09-17,Lech,UEFA Europa League,Crystal Palace,Lech,4,0,false,true,90,Sofascore
+2026-09-20,Lech,Ekstraklasa,Lech,Radomiak Radom,5,1,false,true,90,Sofascore
+2026-09-30,Poland U21,U21 Euro qualifying,Poland U21,Sweden U21,3,0,false,true,90,Flashscore; 90minut
+2026-10-05,Poland U21,U21 Euro qualifying,Italy U21,Poland U21,6,2,false,true,90,Sofascore; Flashscore; 90minut
+2026-10-10,Lech,Ekstraklasa,Slask Wroclaw,Lech,1,4,false,true,90,Sofascore
+2026-10-15,Lech,UEFA Europa League,Lech,Bayer Leverkusen,0,4,false,true,90,Sofascore
+2026-10-18,Lech,Ekstraklasa,Lech,Korona Kielce,6,1,false,true,90,Sofascore
+2026-10-22,Lech,UEFA Europa League,Lech,Sunderland,1,1,false,true,90,Sofascore
+2026-10-25,Lech,Ekstraklasa,Legia Warszawa,Lech,1,2,false,true,90,Sofascore
+2026-10-28,Lech,Polish Cup,Siarka Tarnobrzeg,Lech,1,0,false,true,17,PZPN; 90minut; Flashscore
+2026-10-31,Lech,Ekstraklasa,Lech,Wisla Krakow,3,1,false,true,90,Sofascore
+2026-11-05,Lech,UEFA Europa League,Benfica,Lech,3,1,false,true,90,Sofascore
+2026-11-08,Lech,Ekstraklasa,Lech,Zaglebie Lubin,2,2,false,true,90,Sofascore
+2026-11-13,Poland U21,U21 friendly,Poland U21,Norway U21,2,0,false,false,,Sofascore; Flashscore
+2026-11-17,Poland U21,U21 friendly,Poland U21,Serbia U21,1,0,false,true,30,Flashscore; 90minut
+2026-11-22,Lech,Ekstraklasa,GKS Katowice,Lech,0,1,false,true,90,Sofascore
+2026-11-26,Lech,UEFA Europa League,Union Saint-Gilloise,Lech,2,2,false,true,90,Sofascore
+2026-11-29,Lech,Ekstraklasa,Lech,Pogon Szczecin,0,3,false,true,90,Sofascore
+2026-12-05,Lech,Ekstraklasa,Motor Lublin,Lech,2,2,false,true,90,Sofascore
+2026-12-10,Lech,UEFA Europa League,Lech,Ferencvaros,2,1,false,true,90,Sofascore
+2026-12-13,Lech,Ekstraklasa,Cracovia,Lech,1,4,false,false,,Eurosport
+2026-12-17,Lech,Ekstraklasa,Wisla Plock,Lech,1,1,false,true,90,Sofascore

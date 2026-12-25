@@ -1,0 +1,7 @@
+.env
+data/raw/
+.venv/
+__pycache__/
+AI_LOG.md
+CLAUDE.md
+.claude/
